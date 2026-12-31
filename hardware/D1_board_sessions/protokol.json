@@ -1,0 +1,115 @@
+{
+  "jobs": {
+    "3": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 1
+    },
+    "8": {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 1
+    },
+    "12": {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 1
+    },
+    "18": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 1
+    },
+    "19": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 2
+    },
+    "22": {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 2
+    },
+    "25": {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 2
+    },
+    "36": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 2
+    },
+    "40": {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 3
+    },
+    "41": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 3
+    },
+    "42": {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 3
+    },
+    "53": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 3
+    },
+    "60": {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 4
+    },
+    "63": {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 4
+    },
+    "66": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 4
+    },
+    "72": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 4
+    },
+    "73": {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 5
+    },
+    "84": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 5
+    },
+    "85": {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 5
+    },
+    "90": {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 5
+    }
+  },
+  "attached_pci": "0001:00:00.0 PCI bridge: Broadcom Inc. and subsidiaries BCM2712 PCIe Bridge (rev 21)\n0001:01:00.0 Co-processor: Brainchip Inc AKD1000 Neural Network Coprocessor [Akida] (rev 01)\n0002:00:00.0 PCI bridge: Broadcom Inc. and subsidiaries BCM2712 PCIe Bridge (rev 21)\n0002:01:00.0 Ethernet controller: Raspberry Pi Ltd RP1 PCIe 2.0 South Bridge\n",
+  "detached_pci": "0002:00:00.0 PCI bridge: Broadcom Inc. and subsidiaries BCM2712 PCIe Bridge (rev 21)\n0002:01:00.0 Ethernet controller: Raspberry Pi Ltd RP1 PCIe 2.0 South Bridge\n",
+  "physical_removal_confirmed_by_operator": true,
+  "phases_seconds": [
+    60,
+    10,
+    120,
+    60
+  ],
+  "batch": 1,
+  "torch_threads": 1
+}

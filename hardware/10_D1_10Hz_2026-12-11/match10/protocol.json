@@ -1,0 +1,24 @@
+{
+ "jobs": [
+  [
+   "SNN",
+   "CAACACCA"
+  ],
+  [
+   "FLAT",
+   "ACCACAAC"
+  ],
+  [
+   "FLAT",
+   "CAACACCA"
+  ],
+  [
+   "SNN",
+   "ACCACAAC"
+  ]
+ ],
+ "settle_s": 120,
+ "window_s": 30,
+ "hz": 10,
+ "primary": "all adjacent active minus control pairs; only planned settling excluded"
+}

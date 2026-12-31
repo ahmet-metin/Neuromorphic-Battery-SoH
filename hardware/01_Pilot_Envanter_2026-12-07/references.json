@@ -1,0 +1,179 @@
+{
+  "D1": {
+    "ANN": {
+      "file": "04_Deneyler/E29E2_Followup/v1_cpu/D1/outer00_seed0/A__ANN/model.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-001.zip",
+      "eq": true,
+      "keys": [
+        "position",
+        "raw_decay",
+        "raw_threshold",
+        "gate",
+        "conv1.weight",
+        "conv1.bias"
+      ],
+      "teacher": "none",
+      "spec": [
+        "A",
+        "A",
+        0,
+        0
+      ],
+      "sha_check": true,
+      "data": true
+    },
+    "SNN": {
+      "file": "04_Deneyler/E29E2_Followup/v1_cpu/D1/outer00_seed0/A__SNN/model.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-001.zip",
+      "eq": true,
+      "keys": [
+        "position",
+        "raw_decay",
+        "raw_threshold",
+        "gate",
+        "conv1.weight",
+        "conv1.bias"
+      ],
+      "teacher": "none",
+      "spec": [
+        "A",
+        "A",
+        0,
+        0
+      ],
+      "sha_check": true,
+      "data": true
+    },
+    "SNNV4": {
+      "file": "04_Deneyler/E12A_VoltageTokenBudget/full/D1/T04/SNNV4-cn-KD/models/outer00_seed0.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-003.zip",
+      "eq": true,
+      "keys": [
+        "config_hash",
+        "hash",
+        "model",
+        "train_statistics",
+        "test_cell",
+        "seed"
+      ]
+    }
+  },
+  "D2": {
+    "ANN": {
+      "file": "04_Deneyler/E29E2_Followup/v1_cpu/D2/outer00_seed0/fourbin_AD__ANN/model.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-001.zip",
+      "eq": true,
+      "keys": [
+        "position",
+        "raw_decay",
+        "raw_threshold",
+        "gate",
+        "conv1.weight",
+        "conv1.bias"
+      ],
+      "teacher": "none",
+      "spec": [
+        "fourbin_AD",
+        "AD",
+        4,
+        0
+      ],
+      "sha_check": true,
+      "data": true
+    },
+    "SNN": {
+      "file": "04_Deneyler/E29E2_Followup/v1_cpu/D2/outer00_seed0/fourbin_AD__SNN/model.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-002.zip",
+      "eq": true,
+      "keys": [
+        "position",
+        "raw_decay",
+        "raw_threshold",
+        "gate",
+        "conv1.weight",
+        "conv1.bias"
+      ],
+      "teacher": "none",
+      "spec": [
+        "fourbin_AD",
+        "AD",
+        4,
+        0
+      ],
+      "sha_check": true,
+      "data": true
+    },
+    "SNNV4": {
+      "file": "04_Deneyler/E12A_VoltageTokenBudget/full/D2/T04/SNNV4-cn-KD/models/outer00_seed0.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-003.zip",
+      "eq": true,
+      "keys": [
+        "config_hash",
+        "hash",
+        "model",
+        "train_statistics",
+        "test_cell",
+        "seed"
+      ]
+    }
+  },
+  "D3": {
+    "ANN": {
+      "file": "04_Deneyler/E29E2_Followup/v1_cpu/D3/outer00_seed0/D__ANN/model.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-002.zip",
+      "eq": true,
+      "keys": [
+        "position",
+        "raw_decay",
+        "raw_threshold",
+        "gate",
+        "conv1.weight",
+        "conv1.bias"
+      ],
+      "teacher": "none",
+      "spec": [
+        "D",
+        "D",
+        0,
+        0
+      ],
+      "sha_check": true,
+      "data": true
+    },
+    "SNN": {
+      "file": "04_Deneyler/E29E2_Followup/v1_cpu/D3/outer00_seed0/D__SNN/model.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-002.zip",
+      "eq": true,
+      "keys": [
+        "position",
+        "raw_decay",
+        "raw_threshold",
+        "gate",
+        "conv1.weight",
+        "conv1.bias"
+      ],
+      "teacher": "none",
+      "spec": [
+        "D",
+        "D",
+        0,
+        0
+      ],
+      "sha_check": true,
+      "data": true
+    },
+    "SNNV4": {
+      "file": "04_Deneyler/E12A_VoltageTokenBudget/full/D3/T04/SNNV4-cn-KD/models/outer00_seed0.pt",
+      "part": "04_Deneyler-20261206T204656Z-1-004.zip",
+      "eq": true,
+      "keys": [
+        "config_hash",
+        "hash",
+        "model",
+        "train_statistics",
+        "test_cell",
+        "seed"
+      ]
+    }
+  }
+}

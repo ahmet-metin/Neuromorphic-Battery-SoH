@@ -1,0 +1,25 @@
+{
+  "status": "pilot_finished",
+  "scope": "pilot",
+  "training_rows": 6,
+  "training_eligible": 6,
+  "strict_training_pass": 0,
+  "held_cell_rows": 6,
+  "primary_native_evaluated": 3,
+  "candidate_bundles": [
+    "D1/outer00_seed0/v1_qml_gap_QAT/test/hardware_candidate",
+    "D1/outer00_seed0/v1_qml_flat_QAT/test/hardware_candidate",
+    "D2/outer00_seed0/v1_qml_gap_QAT/test/hardware_candidate",
+    "D2/outer00_seed0/v1_qml_flat_QAT/test/hardware_candidate",
+    "D3/outer00_seed0/v1_qml_gap_QAT/test/hardware_candidate",
+    "D3/outer00_seed0/v1_qml_flat_QAT/test/hardware_candidate"
+  ],
+  "worker_sha": "ee7167a7257a1397209b171b02b3818d408f85bcd69d6d2a38886b62720264cc",
+  "encoder_sha": "7423ee4fd1ed54668ab9bd901beaa1e6180afd4b240262cd5a792e83e30d4323",
+  "gate_sha": "b5eddce9aa7a8f2b8cd6f3e317b204c2c65f4d95a926f6045b06c40d2d8ce403",
+  "test_csv_sha": "966af127589110a2ad3edbe545eafabaad3163fc101f9fab38b6796711d51412",
+  "physical_chip_used": false,
+  "production_ready": false,
+  "test_used_for_selection": false,
+  "exploratory_reused_datasets": true
+}

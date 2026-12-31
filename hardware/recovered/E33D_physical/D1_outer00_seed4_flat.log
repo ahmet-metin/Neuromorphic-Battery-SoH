@@ -1,0 +1,62 @@
+Physical devices: [<akida.core.HardwareDevice object at 0x7ffefae16630>]
+                                     Model Summary                                     
+_______________________________________________________________________________________
+Input shape  Output shape  Sequences  Layers  NPs  Skip DMAs  External Memory (Bytes)
+=======================================================================================
+[5, 32, 3]   [1, 1, 1]     1          4       26   0          46336                  
+_______________________________________________________________________________________
+
+_________________________
+Component (type)  Count
+=========================
+HRC               1    
+_________________________
+CNP1              24   
+_________________________
+FNP2              1    
+_________________________
+FNP3              1    
+_________________________
+
+           External Memory Summary            
+______________________________________________
+Layer (type)         External Memory (Bytes)
+==============================================
+soh_latent (Fully.)  46336                  
+______________________________________________
+
+____________________________________________________________________
+Layer (type)            Output shape  Kernel shape      Components
+
+====== HW/stem_conv-soh_zscore (Hardware) - size: 104260 bytes =====
+
+stem_conv (InputConv.)  [5, 32, 16]   (5, 5, 3, 16)     1 HRC     
+____________________________________________________________________
+feature_conv (Conv.)    [5, 32, 24]   (3, 3, 16, 24)    24 CNP1   
+____________________________________________________________________
+soh_latent (Fully.)     [1, 1, 16]    (1, 1, 3840, 16)  1 FNP2    
+____________________________________________________________________
+soh_zscore (Fully.)     [1, 1, 1]     (1, 1, 16, 1)     1 FNP3    
+____________________________________________________________________
+{
+  "integer_exact": true,
+  "physical_virtual_parity_max": 0.0,
+  "parity_pass": true,
+  "bundle_status": "evaluation_candidate",
+  "dataset": "D1",
+  "arm": "v1_qml_flat_QAT",
+  "physical_chip_used": true,
+  "device": "<akida.core.HardwareDevice object at 0x7ffefae16630>",
+  "device_index": 0,
+  "akida_version": "2.19.3",
+  "model_sha256": "1ee36989973e1eea9ac5ebda9e9552d44e7b04363d2973f03589d3793d546ed6",
+  "sample_role": "held_cell",
+  "n": 11,
+  "rmse": 0.011085946675642812,
+  "mae": 0.008877579452259997,
+  "inference_only_median_ms": 0.6277889999999999,
+  "inference_only_p95_ms": 0.6387231999999999,
+  "includes_encoding": false,
+  "power_energy_measured": false,
+  "production_ready": false
+}

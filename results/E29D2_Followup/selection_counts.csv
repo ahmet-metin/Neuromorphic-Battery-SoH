@@ -1,0 +1,7 @@
+dataset,arm,backend,selected_runs
+D1,mlp_cycle,classical,3
+D1,ridge_log_cycle,classical,17
+D1,xgb_cycle,classical,5
+D2,ridge_cycle,classical,30
+D2,xgb_cycle,classical,10
+D3,xgb_cycle,classical,25

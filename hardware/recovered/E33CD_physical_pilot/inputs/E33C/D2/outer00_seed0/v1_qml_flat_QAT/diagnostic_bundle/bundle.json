@@ -1,0 +1,20 @@
+{
+  "schema": "snnsoh-akd1000-v1",
+  "target": "Akida v1",
+  "status": "diagnostic_training_only",
+  "production_ready": false,
+  "sample_role": "outer_training",
+  "dataset": "D2",
+  "arm": "v1_qml_flat_QAT",
+  "input_shape": [
+    5,
+    32,
+    3
+  ],
+  "source_result_sha": "e1580efd80e2fb240fecbd53fbdb4348a39552ee92d2d4847c7a85ea118709da",
+  "files": {
+    "model_akida.fbz": "360f09359bd66917f6c623e394669cbf9836ecffaec752b3801df8bad902b8bf",
+    "hardware_vectors.npz": "82c496b597218befe5c435aea7f07e8a626034325bf2f03f11582e4937172178",
+    "encoder.json": "d95f12402e65ecccbcc02322d5e69fe980a64565a5d2376375ba8f4297bf0579"
+  }
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "mode": "torch",
+  "model": "D1_ANN",
+  "repeat": 1,
+  "hz": 10
+ },
+ {
+  "mode": "torch",
+  "model": "D1_SNN",
+  "repeat": 1,
+  "hz": 10
+ },
+ {
+  "mode": "chip",
+  "model": "E33D_D1_v1_qml_flat_QAT",
+  "repeat": 1,
+  "hz": 10
+ },
+ {
+  "mode": "chip",
+  "model": "E33D_D1_v1_qml_gap_QAT",
+  "repeat": 1,
+  "hz": 10
+ },
+ {
+  "mode": "torch",
+  "model": "D1_ANN",
+  "repeat": 1,
+  "hz": 1
+ },
+ {
+  "mode": "chip",
+  "model": "E33D_D1_v1_qml_gap_QAT",
+  "repeat": 1,
+  "hz": 1
+ },
+ {
+  "mode": "torch",
+  "model": "D1_SNN",
+  "repeat": 1,
+  "hz": 1
+ },
+ {
+  "mode": "chip",
+  "model": "E33D_D1_v1_qml_flat_QAT",
+  "repeat": 1,
+  "hz": 1
+ },
+ {
+  "mode": "torch",
+  "model": "D1_SNN",
+  "repeat": 1,
+  "hz": 0.016666666666666666
+ },
+ {
+  "mode": "torch",
+  "model": "D1_ANN",
+  "repeat": 1,
+  "hz": 0.016666666666666666
+ },
+ {
+  "mode": "chip",
+  "model": "E33D_D1_v1_qml_flat_QAT",
+  "repeat": 1,
+  "hz": 0.016666666666666666
+ },
+ {
+  "mode": "chip",
+  "model": "E33D_D1_v1_qml_gap_QAT",
+  "repeat": 1,
+  "hz": 0.016666666666666666
+ }
+]

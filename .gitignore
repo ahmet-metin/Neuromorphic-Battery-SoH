@@ -1,0 +1,17 @@
+# Locally downloaded and generated battery data
+*.npz
+*.npy
+*.mat
+*.zip
+*.h5
+*.hdf5
+*.parquet
+data/*
+!data/README.md
+code/baseline_E34/inputs/D1.csv
+code/baseline_E34/inputs/D2.csv
+code/baseline_E34/inputs/D3.csv
+02_Veri/
+__pycache__/
+.ipynb_checkpoints/
+.venv/

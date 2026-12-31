@@ -1,0 +1,31 @@
+{
+  "priz": "pi5-priz",
+  "kart": "pi5",
+  "bas": 1796591578.659784,
+  "son": 1796591579.0906324,
+  "sure_sn": 0.431,
+  "n": 1,
+  "enerji_j": 3.055,
+  "enerji_wh": 0.000849,
+  "ortalama_w": 7.0904,
+  "kapsama": 1.0,
+  "en_buyuk_bosluk_sn": 1.005,
+  "min_w": 7.095,
+  "maks_w": 7.095,
+  "tampon_bas": 1796591263.5522537,
+  "yontem": "W(t) par\u00e7al\u0131 do\u011frusal, trapez; kenarlar kom\u015fu \u00f6rnekten ara de\u011fer",
+  "ornekler": [
+    [
+      1796591578.796,
+      7.095,
+      221.176,
+      0.072
+    ]
+  ],
+  "ornek_sutunlari": [
+    "zaman_epoch",
+    "guc_w",
+    "gerilim_v",
+    "akim_a"
+  ]
+}

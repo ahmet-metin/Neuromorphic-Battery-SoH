@@ -1,0 +1,53 @@
+Physical devices: [<akida.core.HardwareDevice object at 0x7fff7dc96630>]
+                                     Model Summary                                     
+_______________________________________________________________________________________
+Input shape  Output shape  Sequences  Layers  NPs  Skip DMAs  External Memory (Bytes)
+=======================================================================================
+[5, 32, 3]   [1, 1, 1]     1          4       26   0          0                      
+_______________________________________________________________________________________
+
+_________________________
+Component (type)  Count
+=========================
+HRC               1    
+_________________________
+CNP1              24   
+_________________________
+FNP3              2    
+_________________________
+
+__________________________________________________________________
+Layer (type)            Output shape  Kernel shape    Components
+
+===== HW/stem_conv-soh_zscore (Hardware) - size: 58516 bytes =====
+
+stem_conv (InputConv.)  [5, 32, 16]   (5, 5, 3, 16)   1 HRC     
+__________________________________________________________________
+feature_conv (Conv.)    [1, 1, 24]    (3, 3, 16, 24)  24 CNP1   
+__________________________________________________________________
+soh_latent (Fully.)     [1, 1, 16]    (1, 1, 24, 16)  1 FNP3    
+__________________________________________________________________
+soh_zscore (Fully.)     [1, 1, 1]     (1, 1, 16, 1)   1 FNP3    
+__________________________________________________________________
+{
+  "integer_exact": true,
+  "physical_virtual_parity_max": 0.0,
+  "parity_pass": true,
+  "bundle_status": "evaluation_candidate",
+  "dataset": "D2",
+  "arm": "v1_qml_gap_QAT",
+  "physical_chip_used": true,
+  "device": "<akida.core.HardwareDevice object at 0x7fff7dc96630>",
+  "device_index": 0,
+  "akida_version": "2.19.3",
+  "model_sha256": "1e898629f57a36df935dcbb5bb111e16c8438b3e74d646ad9fa8745be17f52e3",
+  "sample_role": "held_cell",
+  "n": 76,
+  "rmse": 0.01121056700547199,
+  "mae": 0.00862169471580608,
+  "inference_only_median_ms": 0.562676,
+  "inference_only_p95_ms": 0.56785165,
+  "includes_encoding": false,
+  "power_energy_measured": false,
+  "production_ready": false
+}

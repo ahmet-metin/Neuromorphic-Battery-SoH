@@ -1,0 +1,22 @@
+{
+  "schema": "snnsoh-akd1000-v1",
+  "target": "Akida v1",
+  "status": "evaluation_candidate",
+  "production_ready": false,
+  "sample_role": "held_cell",
+  "dataset": "D2",
+  "arm": "v1_qml_gap_QAT",
+  "held_cell": "8",
+  "input_shape": [
+    5,
+    32,
+    3
+  ],
+  "source_result_sha": "07864b5026d1bb8e322377109625ebef1df43ac1970e3eedaba84ac16ebb0214",
+  "files": {
+    "model_akida.fbz": "6c9d07f95482eb14d4e1f3ca2250c8469bac10d51ba46d52813c18efe67578ca",
+    "hardware_vectors.npz": "6977619ac7703e68c424787a592b0a61451f067529d94a9a9641cff03aba0d8e",
+    "encoder.json": "d3315e64f182d8c33ccfab1a91968314840e277b3d7d541bdf5fee892b8528d7",
+    "e33d_encoder.py": "7423ee4fd1ed54668ab9bd901beaa1e6180afd4b240262cd5a792e83e30d4323"
+  }
+}

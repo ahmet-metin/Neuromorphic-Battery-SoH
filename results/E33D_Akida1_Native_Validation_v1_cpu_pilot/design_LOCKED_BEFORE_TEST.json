@@ -1,0 +1,30 @@
+{
+  "scope": "pilot",
+  "pairs": [
+    [
+      "D1",
+      0,
+      0
+    ],
+    [
+      "D2",
+      0,
+      0
+    ],
+    [
+      "D3",
+      0,
+      0
+    ]
+  ],
+  "arms": [
+    "v1_qml_gap_QAT",
+    "v1_qml_flat_QAT"
+  ],
+  "worker_sha": "ee7167a7257a1397209b171b02b3818d408f85bcd69d6d2a38886b62720264cc",
+  "encoder_sha": "7423ee4fd1ed54668ab9bd901beaa1e6180afd4b240262cd5a792e83e30d4323",
+  "strict_cross_backend_threshold": 1e-05,
+  "cross_backend_not_gate": true,
+  "primary_arm": "v1_qml_flat_QAT",
+  "test_used_for_selection": false
+}

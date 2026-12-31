@@ -1,0 +1,614 @@
+{
+  "D1": {
+    "cell": "01",
+    "n": 11,
+    "raw_n": 11,
+    "ic": true,
+    "mask": true,
+    "rpt": true,
+    "target": 0.0,
+    "ann": "04_Deneyler/E12A_VoltageTokenBudget/full/D1/T04/ANNV4-cn-KD/models/outer00_seed0.pt",
+    "part": "04_Deneyler-20261206T204656Z-1-003.zip",
+    "sha": "d861fecc3cd749a3a50c6933d3738bea75ed3402fd0a8d67f4c83edd04d7b0c0",
+    "data_match": true,
+    "ann_order": true,
+    "ann_delta": 0.0,
+    "load": true,
+    "other": {
+      "E29A2_matched_IC__ANN": [
+        [
+          "matched_IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D1/outer00_seed0/matched_IC__ANN/model.pt"
+      ],
+      "E29A2_original_IC__ANN": [
+        [
+          "original_IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D1/outer00_seed0/original_IC__ANN/model.pt"
+      ],
+      "E29A2_reference_both__ANN": [
+        [
+          "reference_both",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D1/outer00_seed0/reference_both__ANN/model.pt"
+      ],
+      "E29A2_reference_delta__ANN": [
+        [
+          "reference_delta",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D1/outer00_seed0/reference_delta__ANN/model.pt"
+      ],
+      "E29A5_reference_augmented__ANN": [
+        [
+          "reference_augmented",
+          "A",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A5_Followup/v1_cpu/D1/outer00_seed0/reference_augmented__ANN/model.pt"
+      ],
+      "E29A5_reference_clean__ANN": [
+        [
+          "reference_clean",
+          "A",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A5_Followup/v1_cpu/D1/outer00_seed0/reference_clean__ANN/model.pt"
+      ],
+      "E29D3_cycle_augmented__ANN": [
+        [
+          "cycle_augmented",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29D3_Followup/v1_cpu/D1/outer00_seed0/cycle_augmented__ANN/model.pt"
+      ],
+      "E29D3_cycle_clean__ANN": [
+        [
+          "cycle_clean",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29D3_Followup/v1_cpu/D1/outer00_seed0/cycle_clean__ANN/model.pt"
+      ],
+      "E29E2_AD__ANN": [
+        [
+          "AD",
+          "AD",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D1/outer00_seed0/AD__ANN/model.pt"
+      ],
+      "E29E2_A__ANN": [
+        [
+          "A",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D1/outer00_seed0/A__ANN/model.pt"
+      ],
+      "E29E2_D__ANN": [
+        [
+          "D",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D1/outer00_seed0/D__ANN/model.pt"
+      ],
+      "E29E2_IC__ANN": [
+        [
+          "IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D1/outer00_seed0/IC__ANN/model.pt"
+      ],
+      "E29E2_fourbin_AD__ANN": [
+        [
+          "fourbin_AD",
+          "AD",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D1/outer00_seed0/fourbin_AD__ANN/model.pt"
+      ]
+    },
+    "flat": {
+      "hash": true,
+      "cell": "01",
+      "order": true,
+      "delta": 0.0,
+      "exact": 11,
+      "shape": [
+        11,
+        5,
+        32,
+        3
+      ],
+      "valid": true,
+      "integer": "int32"
+    },
+    "gap": {
+      "hash": true,
+      "cell": "01",
+      "order": true,
+      "delta": 0.0,
+      "exact": 11,
+      "shape": [
+        11,
+        5,
+        32,
+        3
+      ],
+      "valid": true,
+      "integer": "int32"
+    }
+  },
+  "D2": {
+    "cell": "1",
+    "n": 78,
+    "raw_n": 78,
+    "ic": true,
+    "mask": true,
+    "rpt": true,
+    "target": 0.0,
+    "ann": "04_Deneyler/E12A_VoltageTokenBudget/full/D2/T04/ANNV4-cn-KD/models/outer00_seed0.pt",
+    "part": "04_Deneyler-20261206T204656Z-1-004.zip",
+    "sha": "9d496743e53b5784b637a2aaa32c8a2afc69ef438cc261a882177ce3573c0884",
+    "data_match": true,
+    "ann_order": true,
+    "ann_delta": 0.0,
+    "load": true,
+    "other": {
+      "E29A2_matched_IC__ANN": [
+        [
+          "matched_IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D2/outer00_seed0/matched_IC__ANN/model.pt"
+      ],
+      "E29A2_original_IC__ANN": [
+        [
+          "original_IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D2/outer00_seed0/original_IC__ANN/model.pt"
+      ],
+      "E29A2_reference_both__ANN": [
+        [
+          "reference_both",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D2/outer00_seed0/reference_both__ANN/model.pt"
+      ],
+      "E29A2_reference_delta__ANN": [
+        [
+          "reference_delta",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D2/outer00_seed0/reference_delta__ANN/model.pt"
+      ],
+      "E29A5_reference_augmented__ANN": [
+        [
+          "reference_augmented",
+          "A",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A5_Followup/v1_cpu/D2/outer00_seed0/reference_augmented__ANN/model.pt"
+      ],
+      "E29A5_reference_clean__ANN": [
+        [
+          "reference_clean",
+          "A",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A5_Followup/v1_cpu/D2/outer00_seed0/reference_clean__ANN/model.pt"
+      ],
+      "E29D3_cycle_augmented__ANN": [
+        [
+          "cycle_augmented",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29D3_Followup/v1_cpu/D2/outer00_seed0/cycle_augmented__ANN/model.pt"
+      ],
+      "E29D3_cycle_clean__ANN": [
+        [
+          "cycle_clean",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29D3_Followup/v1_cpu/D2/outer00_seed0/cycle_clean__ANN/model.pt"
+      ],
+      "E29E2_AD__ANN": [
+        [
+          "AD",
+          "AD",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D2/outer00_seed0/AD__ANN/model.pt"
+      ],
+      "E29E2_A__ANN": [
+        [
+          "A",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D2/outer00_seed0/A__ANN/model.pt"
+      ],
+      "E29E2_D__ANN": [
+        [
+          "D",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D2/outer00_seed0/D__ANN/model.pt"
+      ],
+      "E29E2_IC__ANN": [
+        [
+          "IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D2/outer00_seed0/IC__ANN/model.pt"
+      ],
+      "E29E2_fourbin_AD__ANN": [
+        [
+          "fourbin_AD",
+          "AD",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D2/outer00_seed0/fourbin_AD__ANN/model.pt"
+      ]
+    },
+    "flat": {
+      "hash": true,
+      "cell": "1",
+      "order": true,
+      "delta": 0.0,
+      "exact": 78,
+      "shape": [
+        78,
+        5,
+        32,
+        3
+      ],
+      "valid": true,
+      "integer": "int32"
+    },
+    "gap": {
+      "hash": true,
+      "cell": "1",
+      "order": true,
+      "delta": 0.0,
+      "exact": 78,
+      "shape": [
+        78,
+        5,
+        32,
+        3
+      ],
+      "valid": true,
+      "integer": "int32"
+    }
+  },
+  "D3": {
+    "cell": "51",
+    "n": 57,
+    "raw_n": 57,
+    "ic": true,
+    "mask": true,
+    "rpt": true,
+    "target": 0.0,
+    "ann": "04_Deneyler/E12A_VoltageTokenBudget/full/D3/T04/ANNV4-cn-KD/models/outer00_seed0.pt",
+    "part": "04_Deneyler-20261206T204656Z-1-004.zip",
+    "sha": "265782df3facff3ea627745dc42fa4665c111d2da17ca3b296e35c2dbe8a5bf5",
+    "data_match": true,
+    "ann_order": true,
+    "ann_delta": 0.0,
+    "load": true,
+    "other": {
+      "E29A2_matched_IC__ANN": [
+        [
+          "matched_IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D3/outer00_seed0/matched_IC__ANN/model.pt"
+      ],
+      "E29A2_original_IC__ANN": [
+        [
+          "original_IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D3/outer00_seed0/original_IC__ANN/model.pt"
+      ],
+      "E29A2_reference_both__ANN": [
+        [
+          "reference_both",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D3/outer00_seed0/reference_both__ANN/model.pt"
+      ],
+      "E29A2_reference_delta__ANN": [
+        [
+          "reference_delta",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A2_Followup/v1_cpu/D3/outer00_seed0/reference_delta__ANN/model.pt"
+      ],
+      "E29A5_reference_augmented__ANN": [
+        [
+          "reference_augmented",
+          "A",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A5_Followup/v1_cpu/D3/outer00_seed0/reference_augmented__ANN/model.pt"
+      ],
+      "E29A5_reference_clean__ANN": [
+        [
+          "reference_clean",
+          "A",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29A5_Followup/v1_cpu/D3/outer00_seed0/reference_clean__ANN/model.pt"
+      ],
+      "E29D3_cycle_augmented__ANN": [
+        [
+          "cycle_augmented",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29D3_Followup/v1_cpu/D3/outer00_seed0/cycle_augmented__ANN/model.pt"
+      ],
+      "E29D3_cycle_clean__ANN": [
+        [
+          "cycle_clean",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29D3_Followup/v1_cpu/D3/outer00_seed0/cycle_clean__ANN/model.pt"
+      ],
+      "E29E2_AD__ANN": [
+        [
+          "AD",
+          "AD",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D3/outer00_seed0/AD__ANN/model.pt"
+      ],
+      "E29E2_A__ANN": [
+        [
+          "A",
+          "A",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D3/outer00_seed0/A__ANN/model.pt"
+      ],
+      "E29E2_D__ANN": [
+        [
+          "D",
+          "D",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D3/outer00_seed0/D__ANN/model.pt"
+      ],
+      "E29E2_IC__ANN": [
+        [
+          "IC",
+          "",
+          0,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D3/outer00_seed0/IC__ANN/model.pt"
+      ],
+      "E29E2_fourbin_AD__ANN": [
+        [
+          "fourbin_AD",
+          "AD",
+          4,
+          0
+        ],
+        true,
+        true,
+        true,
+        "04_Deneyler/E29E2_Followup/v1_cpu/D3/outer00_seed0/fourbin_AD__ANN/model.pt"
+      ]
+    },
+    "flat": {
+      "hash": true,
+      "cell": "51",
+      "order": true,
+      "delta": 0.0,
+      "exact": 57,
+      "shape": [
+        57,
+        5,
+        32,
+        3
+      ],
+      "valid": true,
+      "integer": "int32"
+    },
+    "gap": {
+      "hash": true,
+      "cell": "51",
+      "order": true,
+      "delta": 0.0,
+      "exact": 57,
+      "shape": [
+        57,
+        5,
+        32,
+        3
+      ],
+      "valid": true,
+      "integer": "int32"
+    }
+  }
+}

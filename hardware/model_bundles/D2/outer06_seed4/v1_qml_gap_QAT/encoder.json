@@ -1,0 +1,96 @@
+{
+  "source_encoder": {
+    "spec": [
+      "compact_AD",
+      "AD",
+      4,
+      8
+    ],
+    "plane_names": [
+      "IC",
+      "delta",
+      "relative"
+    ],
+    "plane_stats": [
+      [
+        1.2163193174507985,
+        0.5544684683435096,
+        true
+      ],
+      [
+        -0.15160208663441552,
+        0.4099527899530787,
+        true
+      ],
+      [
+        -0.017476729641754823,
+        0.20325430335937214,
+        true
+      ]
+    ],
+    "scalar_names": [
+      "cycle"
+    ],
+    "scalar_stats": [
+      [
+        3564.4796380090497,
+        2270.912035131446,
+        true
+      ]
+    ],
+    "stats": {
+      "x_mu": 1.2163193174507985,
+      "x_sd": 0.5544684683435096,
+      "y_mu": 0.8667050160984785,
+      "y_sd": 0.06900244035559375
+    },
+    "native_mask_preserved": true
+  },
+  "stats": {
+    "x_mu": 1.2163193174507985,
+    "x_sd": 0.5544684683435096,
+    "y_mu": 0.8667050160984785,
+    "y_sd": 0.06900244035559375
+  },
+  "downsample_indices": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120,
+    129,
+    137,
+    145,
+    153,
+    161,
+    169,
+    177,
+    185,
+    193,
+    201,
+    209,
+    217,
+    225,
+    233,
+    241,
+    249
+  ],
+  "input_shape": [
+    5,
+    32,
+    3
+  ],
+  "input_dtype": "uint8",
+  "input_boundary": "native-grid IC/mask + first-reference IC/mask + cycle and optional raw features; not voltage/current stream"
+}

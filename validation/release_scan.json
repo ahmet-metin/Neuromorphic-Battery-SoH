@@ -1,0 +1,10 @@
+{
+  "scope": "Pattern scan of text files; not certification of binary artifacts or third-party license terms.",
+  "matches": [],
+  "reviewed_false_positives": [
+    {
+      "file": "code/notebooks/E34_V3/E34_V3_Cross_Model_Resource_Energy_Colab.ipynb",
+      "note": "Prefix-like substring within embedded base64 ZIP, reviewed; no literal credential."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "source_encoder": {
+    "spec": [
+      "ref_4bin",
+      "A",
+      4,
+      4
+    ],
+    "plane_names": [
+      "IC",
+      "delta",
+      "relative"
+    ],
+    "plane_stats": [
+      [
+        6.597209302325582,
+        3.148656653818323,
+        true
+      ],
+      [
+        -0.8913952663332917,
+        1.1325556323777075,
+        true
+      ],
+      [
+        -0.10386826039501851,
+        0.09761812974100849,
+        true
+      ]
+    ],
+    "scalar_names": [],
+    "scalar_stats": [],
+    "stats": {
+      "x_mu": 6.597209302325582,
+      "x_sd": 3.148656653818323,
+      "y_mu": 0.873863103670009,
+      "y_sd": 0.08209354789097516
+    },
+    "native_mask_preserved": true
+  },
+  "stats": {
+    "x_mu": 6.597209302325582,
+    "x_sd": 3.148656653818323,
+    "y_mu": 0.873863103670009,
+    "y_sd": 0.08209354789097516
+  },
+  "downsample_indices": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120,
+    129,
+    137,
+    145,
+    153,
+    161,
+    169,
+    177,
+    185,
+    193,
+    201,
+    209,
+    217,
+    225,
+    233,
+    241,
+    249
+  ],
+  "input_shape": [
+    5,
+    32,
+    3
+  ],
+  "input_dtype": "uint8",
+  "input_boundary": "native-grid IC/mask + first-reference IC/mask + cycle and optional raw features; not voltage/current stream"
+}

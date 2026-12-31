@@ -1,0 +1,3 @@
+# E34 baseline comparison
+
+Original E34 V3 source code and saved ranking/metric inputs are retained. The three cohort feature tables (inputs/D1.csv, D2.csv, D3.csv) and pilot battery input vectors (*.npz) are omitted. Prepare those inputs locally from the original data sources; see the repository data documentation. The original input_manifest.json lists the expected file fingerprints for exact replay. The Colab notebook stages the extracted source directory rather than embedding an archive containing battery data. The full E34 rerun requires restoring the matching locally generated inputs and original project paths.

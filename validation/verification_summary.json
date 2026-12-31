@@ -1,0 +1,16 @@
+{
+  "aggregate_checks": 299,
+  "prediction_and_physical_checks": 2988,
+  "model_bundles": 180,
+  "passed": {
+    "checks.csv": 299,
+    "prediction_checks.csv": 2988,
+    "bundle_checks.csv": 180
+  },
+  "prediction_files": 841,
+  "prediction_rows": 41445,
+  "physical_reference_vectors": 8650,
+  "prepared_ic_archives": 9,
+  "source_manifest_entries": 3871,
+  "scope": "Offline consistency verification; no retraining, new hardware runs or final typeset figure recreation."
+}

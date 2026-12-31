@@ -1,0 +1,15 @@
+{
+  "status": "audit_finished",
+  "scope": "pilot",
+  "audit_rows": 18,
+  "training_eligible": 0,
+  "held_cell_rows": 0,
+  "strict_pilot_candidates": 0,
+  "diagnostic_bundles": 6,
+  "physical_chip_used": false,
+  "production_ready": false,
+  "test_used_for_selection": false,
+  "gate_sha": "d2c9837a18c0c3caa30e764c915dd401dd0f40ead36fb4e96a93d42f4210370f",
+  "audit_sha": "6b4d81238ff1fe31b474483e319f1f8792219a7d52bfe814bd497374174e9d57",
+  "source_gate_sha": "5155f756960ceb4fbbb817dda035046e9b4d63c0a6656f4dcd70e4fb1777d89c"
+}

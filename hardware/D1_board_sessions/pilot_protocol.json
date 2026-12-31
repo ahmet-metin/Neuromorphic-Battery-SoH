@@ -1,0 +1,174 @@
+{
+  "order": [
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 1
+    },
+    null,
+    null,
+    null,
+    {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 1
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 1
+    },
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 2
+    },
+    null,
+    null,
+    {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 2
+    },
+    null,
+    null,
+    {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 2
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 2
+    },
+    null,
+    null,
+    null,
+    {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 3
+    },
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 3
+    },
+    {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 3
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 3
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 4
+    },
+    null,
+    null,
+    {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 4
+    },
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 4
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 4
+    },
+    {
+      "mode": "torch",
+      "model": "D1_SNN",
+      "repeat": 5
+    },
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_flat_QAT",
+      "repeat": 5
+    },
+    {
+      "mode": "torch",
+      "model": "D1_ANN",
+      "repeat": 5
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+      "mode": "akida",
+      "model": "E33D_D1_v1_qml_gap_QAT",
+      "repeat": 5
+    }
+  ]
+}

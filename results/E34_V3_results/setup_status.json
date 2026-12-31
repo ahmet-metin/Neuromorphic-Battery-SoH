@@ -1,0 +1,20 @@
+{
+  "state": "READY",
+  "stage": "complete",
+  "started_utc": "2026-12-11T21:25:35.117663+00:00",
+  "python": "/content/E34_V3_source/.venv312_v3/bin/python",
+  "preflight_returncodes": {
+    "core": 0,
+    "sklearn": 0,
+    "xgboost": 0,
+    "torch": 0,
+    "matplotlib": 0,
+    "lightgbm": 0,
+    "catboost": 0,
+    "pool_factories": 0
+  },
+  "akida_install_returncode": 0,
+  "akida_import_returncode": 0,
+  "dependency_check_returncode": 0,
+  "finished_utc": "2026-12-11T21:26:13.154306+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "design_sha": "d41b2fc69242518ddad456350592ee3746e0988900b182736712ab743d8ed38c",
+  "arms": {
+    "D1/0/0/v1_qml_gap_QAT": {
+      "sha": "e3868d61193fc97f3fdad4dc8b95af0e1f1614c2e32c633bff7fb49f91919d85",
+      "eligible": true
+    },
+    "D1/0/0/v1_qml_flat_QAT": {
+      "sha": "1cc57bb295a5736060e77de6867fb551f442374bed00720212578ae441912eb7",
+      "eligible": true
+    },
+    "D2/0/0/v1_qml_gap_QAT": {
+      "sha": "4b43b82340024f66419d9eb7f3b80ace1a4298086d9b1b783c89d5514395bb01",
+      "eligible": true
+    },
+    "D2/0/0/v1_qml_flat_QAT": {
+      "sha": "939722616b8fd1f5d81bbb11d0500e182665eb49ca711b65ca667f00982f6ff6",
+      "eligible": true
+    },
+    "D3/0/0/v1_qml_gap_QAT": {
+      "sha": "bff3515d161478238ec50a12e57194753a81559df5469c83de95e2fc3f59c03f",
+      "eligible": true
+    },
+    "D3/0/0/v1_qml_flat_QAT": {
+      "sha": "1e2d9838724dc857e2e16145a90d4e9c0297c5548f253587a2ff29503f561a02",
+      "eligible": true
+    }
+  },
+  "test_used_for_selection": false
+}

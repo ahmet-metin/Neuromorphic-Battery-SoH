@@ -1,0 +1,22 @@
+{
+  "integer_exact": true,
+  "physical_virtual_parity_max": 0.0,
+  "parity_pass": true,
+  "bundle_status": "evaluation_candidate",
+  "dataset": "D3",
+  "arm": "v1_qml_flat_QAT",
+  "physical_chip_used": true,
+  "device": "<akida.core.HardwareDevice object at 0x7fff783b6630>",
+  "device_index": 0,
+  "akida_version": "2.19.3",
+  "model_sha256": "1ddd3c734f4ad3afcce54d802395c6dce23a0632c533269c0f26afd9cbcaeef1",
+  "sample_role": "held_cell",
+  "n": 57,
+  "rmse": 0.004689503108593702,
+  "mae": 0.003713648606814689,
+  "inference_only_median_ms": 0.6535005,
+  "inference_only_p95_ms": 0.6570120500000001,
+  "includes_encoding": false,
+  "power_energy_measured": false,
+  "production_ready": false
+}

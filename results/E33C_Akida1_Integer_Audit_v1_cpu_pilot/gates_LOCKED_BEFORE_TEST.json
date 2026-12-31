@@ -1,0 +1,79 @@
+{
+  "scope": "pilot",
+  "audit_sha": "6b4d81238ff1fe31b474483e319f1f8792219a7d52bfe814bd497374174e9d57",
+  "test_used_for_selection": false,
+  "arms": {
+    "D1/0/0/v1_qml_gap_PTQ": {
+      "sha": "1852ff84982c84d7fff7b1bc9433b4fbb6ac85cb67ad67537b5e84f72bd4f43a",
+      "eligible": false
+    },
+    "D1/0/0/v1_qml_gap_QAT": {
+      "sha": "474c10fc0ced3427a1afdde93730f816ab144db09a40802c28f7c6dc46d2d3c8",
+      "eligible": false
+    },
+    "D1/0/0/v1_qml_flat_PTQ": {
+      "sha": "0e9697adddaf7b9a26ffbb260daa103f362d9a25f97eb806e5c1bcece3c902b4",
+      "eligible": false
+    },
+    "D1/0/0/v1_qml_flat_QAT": {
+      "sha": "c9e5eb18f414c1e38424300a23de888593ac6e59527c8c6adf7aaf1c451fb5cd",
+      "eligible": false
+    },
+    "D1/0/0/v1_reload_PTQ": {
+      "sha": "b6a36957dc45fdf4b34404282d49c23f567d34d8041774e3cc5b73df8d25d877",
+      "eligible": false
+    },
+    "D1/0/0/v1_reload_QAT": {
+      "sha": "60ee998528a0b9eb0b2a28bdc4ec7678a9a7b8cbd1ffcf6a5ade1000f44ecee9",
+      "eligible": false
+    },
+    "D2/0/0/v1_qml_gap_PTQ": {
+      "sha": "e8866b206c1da5336241189eb97099776d571bb762b54ba81d213f278e53b59f",
+      "eligible": false
+    },
+    "D2/0/0/v1_qml_gap_QAT": {
+      "sha": "5fd4750da20f0cee41db88d42809a4121341491e3d72b423890f28a2af2978c9",
+      "eligible": false
+    },
+    "D2/0/0/v1_qml_flat_PTQ": {
+      "sha": "212c28c3e6cb534db093f8b5f95ee4070ce1e6ac3c821402b70e71edefdcc9cd",
+      "eligible": false
+    },
+    "D2/0/0/v1_qml_flat_QAT": {
+      "sha": "6f2154475c915876dfa15811fad3399fbe07349f4206baa2f0126ab010582003",
+      "eligible": false
+    },
+    "D2/0/0/v1_reload_PTQ": {
+      "sha": "29993fca430ba998e5972d77b9a72c645c8dd7845f121e93de3a01cd7ee44a41",
+      "eligible": false
+    },
+    "D2/0/0/v1_reload_QAT": {
+      "sha": "6be1799cbf9c819fae5c6d558e1d0c2625c242891e27288a5fc153c23ee63587",
+      "eligible": false
+    },
+    "D3/0/0/v1_qml_gap_PTQ": {
+      "sha": "ba646ebc228f004d97b2e4fcec0664b6ce77e70ad778068ffa3ca51e2d6ed221",
+      "eligible": false
+    },
+    "D3/0/0/v1_qml_gap_QAT": {
+      "sha": "8b956fe53375e8da97a8f0ce0735c18d6f98c2d1049cb9217961700040f7f70b",
+      "eligible": false
+    },
+    "D3/0/0/v1_qml_flat_PTQ": {
+      "sha": "f81097af2dc549d50bfd15ef85db7c9ba37f6812c2e5669627a29074db5b78c4",
+      "eligible": false
+    },
+    "D3/0/0/v1_qml_flat_QAT": {
+      "sha": "9fa425c4e196a2738b7ca8efd476c42737fe098039d29e5d088a8a02c3c6839e",
+      "eligible": false
+    },
+    "D3/0/0/v1_reload_PTQ": {
+      "sha": "6e2b61fc83cbcf5f8deffb667814a81f70c501e31c765ccb781653b106de8598",
+      "eligible": false
+    },
+    "D3/0/0/v1_reload_QAT": {
+      "sha": "f703e808123d69ec44e7d5ef07552030b9e44838f06063bf31b9e455f3f27311",
+      "eligible": false
+    }
+  }
+}

@@ -1,0 +1,53 @@
+Physical devices: [<akida.core.HardwareDevice object at 0x7fff5359d3f0>]
+                                     Model Summary                                     
+_______________________________________________________________________________________
+Input shape  Output shape  Sequences  Layers  NPs  Skip DMAs  External Memory (Bytes)
+=======================================================================================
+[5, 32, 3]   [1, 1, 1]     1          4       26   0          0                      
+_______________________________________________________________________________________
+
+_________________________
+Component (type)  Count
+=========================
+HRC               1    
+_________________________
+CNP1              24   
+_________________________
+FNP3              2    
+_________________________
+
+__________________________________________________________________
+Layer (type)            Output shape  Kernel shape    Components
+
+===== HW/stem_conv-soh_zscore (Hardware) - size: 58516 bytes =====
+
+stem_conv (InputConv.)  [5, 32, 16]   (5, 5, 3, 16)   1 HRC     
+__________________________________________________________________
+feature_conv (Conv.)    [1, 1, 24]    (3, 3, 16, 24)  24 CNP1   
+__________________________________________________________________
+soh_latent (Fully.)     [1, 1, 16]    (1, 1, 24, 16)  1 FNP3    
+__________________________________________________________________
+soh_zscore (Fully.)     [1, 1, 1]     (1, 1, 16, 1)   1 FNP3    
+__________________________________________________________________
+{
+  "integer_exact": true,
+  "physical_virtual_parity_max": 0.0,
+  "parity_pass": true,
+  "bundle_status": "diagnostic_training_only",
+  "dataset": "D3",
+  "arm": "v1_qml_gap_QAT",
+  "physical_chip_used": true,
+  "device": "<akida.core.HardwareDevice object at 0x7fff5359d3f0>",
+  "device_index": 0,
+  "akida_version": "2.19.3",
+  "model_sha256": "b4f4f7a7c612f0f8f16da0e6c8830095283988eb2d749511f57ce21d7c892943",
+  "sample_role": "outer_training",
+  "n": 32,
+  "rmse": 0.009041497773575683,
+  "mae": 0.007605018295361747,
+  "inference_only_median_ms": 0.5817745,
+  "inference_only_p95_ms": 0.5866903,
+  "includes_encoding": false,
+  "power_energy_measured": false,
+  "production_ready": false
+}

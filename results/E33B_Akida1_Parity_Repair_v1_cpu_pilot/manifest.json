@@ -1,0 +1,46 @@
+{
+  "status": "pilot_finished",
+  "scope": "pilot",
+  "pairs": [
+    [
+      "D1",
+      0,
+      0
+    ],
+    [
+      "D2",
+      0,
+      0
+    ],
+    [
+      "D3",
+      0,
+      0
+    ]
+  ],
+  "arms": [
+    "v1_reload_PTQ",
+    "v1_reload_QAT",
+    "v1_legacy_gap_PTQ",
+    "v1_legacy_gap_QAT",
+    "v1_qml_gap_PTQ",
+    "v1_qml_gap_QAT",
+    "v1_qml_flat_PTQ",
+    "v1_qml_flat_QAT",
+    "v1_legacy_flat_PTQ",
+    "v1_legacy_flat_QAT"
+  ],
+  "training_rows": 30,
+  "mapping_success": 30,
+  "training_eligible": 0,
+  "held_cell_rows": 0,
+  "virtual_ready": 0,
+  "physical_chip_used": false,
+  "test_used_for_selection": false,
+  "exploratory_reused_datasets": true,
+  "source_worker_sha": "b71157bc20a27227a89606c0431ba3879549a8093608e95e0495dfc38ddeb8b4",
+  "source_audit_sha": "3f9b5a84fcc0f50cd2b01250b21628090b44eef6d4e0c325935ad7c06b3c94f6",
+  "repair_sha": "1da56b1edc9f4dbf3ec327211d1830e04226b5cdfcc52e11627b303593f97f3d",
+  "core_sha": "2394687a7d1e69487c09573b63236db5358a56879262d0ce57c22b570d887769",
+  "gate_lock_sha": "5155f756960ceb4fbbb817dda035046e9b4d63c0a6656f4dcd70e4fb1777d89c"
+}

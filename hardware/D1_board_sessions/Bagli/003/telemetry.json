@@ -1,0 +1,3873 @@
+{
+ "rows": [
+  {
+   "t": 30313.635569238,
+   "temp": 45.75,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.319872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30314.635647617,
+   "temp": 44.65,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.35264,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30315.635725811,
+   "temp": 44.1,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.35264,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30316.635804839,
+   "temp": 45.2,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.369024,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30317.635897626,
+   "temp": 45.2,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.5,
+   "rss_mb": 42.369024,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30318.635990562,
+   "temp": 45.2,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.369024,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30319.636085923,
+   "temp": 45.2,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.369024,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30320.636180637,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.385408,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30321.636273925,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.385408,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30322.636367527,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.385408,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30323.636460816,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.385408,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30324.636551734,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.385408,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30325.636644392,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.385408,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30326.636735477,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30327.636825711,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30328.636917648,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30329.637011344,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30330.63710256,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30331.637192423,
+   "temp": 43.55,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30332.637302491,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 2.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30333.637400651,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30334.637493793,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30335.637586786,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30336.637677503,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.3,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30337.637769812,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30338.637862769,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30339.637953893,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30340.63804298,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30341.638134623,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30342.638228377,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30343.638320169,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30344.638411609,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30345.638503808,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30346.63859684,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30347.638690188,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30348.638782276,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30349.638875383,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30350.638971917,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30351.639063913,
+   "temp": 43.55,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30352.639153799,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30353.639245999,
+   "temp": 43.55,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30354.639335922,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30355.639427159,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30356.63951736,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30357.639607247,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30358.639696966,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30359.639784982,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30360.639875573,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30361.639965719,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30362.640057235,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30363.640147937,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30364.640239047,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30365.64033012,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30366.640421248,
+   "temp": 43.55,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30367.64051221,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30368.640604153,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.418176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30369.640696764,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30370.640787856,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30371.640879503,
+   "temp": 44.65,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30372.640970244,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30373.64106104,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30374.646649654,
+   "temp": 47.95,
+   "freq_khz": 2400000,
+   "cpu_pct": 95.4,
+   "system_pct": 23.7,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30375.651970916,
+   "temp": 47.4,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.6,
+   "system_pct": 25.1,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30376.657456623,
+   "temp": 47.95,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.9,
+   "system_pct": 25.0,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30377.662743182,
+   "temp": 48.5,
+   "freq_khz": 2400000,
+   "cpu_pct": 98.9,
+   "system_pct": 25.1,
+   "rss_mb": 42.43456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30378.667897982,
+   "temp": 48.5,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 42.450944,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30379.673420171,
+   "temp": 48.5,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 42.450944,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30380.678568008,
+   "temp": 48.5,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 42.450944,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30381.683943493,
+   "temp": 48.5,
+   "freq_khz": 2400000,
+   "cpu_pct": 101.0,
+   "system_pct": 25.3,
+   "rss_mb": 42.450944,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30382.689206905,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 42.450944,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30383.694534057,
+   "temp": 49.05,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.0,
+   "rss_mb": 42.467328,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30384.699676969,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 24.9,
+   "rss_mb": 42.5984,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30385.70488977,
+   "temp": 48.5,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.2,
+   "rss_mb": 42.729472,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30386.710135404,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 24.9,
+   "rss_mb": 42.893312,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30387.715657057,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 24.9,
+   "rss_mb": 43.204608,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30388.720852414,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 43.352064,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30389.726122401,
+   "temp": 49.05,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.9,
+   "system_pct": 25.2,
+   "rss_mb": 43.49952,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30390.731488203,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 98.9,
+   "system_pct": 25.0,
+   "rss_mb": 43.66336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30391.736857486,
+   "temp": 47.95,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 24.9,
+   "rss_mb": 43.810816,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30392.742104677,
+   "temp": 49.05,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.4,
+   "rss_mb": 43.958272,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30393.747463219,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.0,
+   "rss_mb": 44.105728,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30394.752745336,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 101.5,
+   "system_pct": 25.1,
+   "rss_mb": 44.630016,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30395.758011843,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 44.793856,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30396.763620497,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.1,
+   "rss_mb": 44.941312,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30397.769235022,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 45.088768,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30398.774546695,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.2,
+   "rss_mb": 45.236224,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30399.780011813,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.0,
+   "rss_mb": 45.400064,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30400.785390709,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 24.9,
+   "rss_mb": 45.54752,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30401.790561919,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.2,
+   "rss_mb": 45.694976,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30402.796165982,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 24.9,
+   "rss_mb": 46.153728,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30403.80139386,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.0,
+   "rss_mb": 46.317568,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30404.806893126,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 46.465024,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30405.812416597,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.3,
+   "rss_mb": 46.61248,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30406.817873901,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 24.9,
+   "rss_mb": 46.759936,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30407.823035501,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 46.923776,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30408.828238435,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 47.071232,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30409.833794647,
+   "temp": 49.05,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.2,
+   "rss_mb": 47.218688,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30410.839190489,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 47.366144,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30411.844514756,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 47.529984,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30412.849862431,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.0,
+   "rss_mb": 47.67744,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30413.854999347,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 47.824896,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30414.860158634,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.4,
+   "system_pct": 25.1,
+   "rss_mb": 47.972352,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30415.865383365,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 48.136192,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30416.870684152,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 48.283648,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30417.875955198,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.2,
+   "rss_mb": 48.431104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30418.881459745,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.1,
+   "rss_mb": 48.57856,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30419.88669605,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 24.9,
+   "rss_mb": 48.7424,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30420.891905338,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 48.889856,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30421.897268181,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 24.9,
+   "rss_mb": 49.053696,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30422.902450598,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.0,
+   "system_pct": 25.1,
+   "rss_mb": 49.217536,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30423.907779108,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 49.364992,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30424.913146563,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.9,
+   "system_pct": 25.0,
+   "rss_mb": 49.528832,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30425.91843124,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.8,
+   "system_pct": 25.0,
+   "rss_mb": 49.676288,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30426.923590676,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.7,
+   "system_pct": 25.1,
+   "rss_mb": 49.823744,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30427.928757223,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.4,
+   "system_pct": 25.1,
+   "rss_mb": 49.987584,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30428.933996475,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 50.13504,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30429.939191708,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.0,
+   "system_pct": 25.1,
+   "rss_mb": 50.282496,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30430.944772108,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 50.429952,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30431.950139989,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.0,
+   "rss_mb": 50.659328,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30432.955298686,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 50.839552,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30433.960760086,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.1,
+   "rss_mb": 51.003392,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30434.96590782,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 24.9,
+   "rss_mb": 51.167232,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30435.971057128,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 51.331072,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30436.976438269,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.0,
+   "rss_mb": 51.511296,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30437.981777226,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.1,
+   "rss_mb": 51.675136,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30438.987202923,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 24.9,
+   "rss_mb": 51.838976,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30439.992734417,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 52.002816,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30440.997996485,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.2,
+   "rss_mb": 52.18304,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30442.003243664,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.9,
+   "system_pct": 24.9,
+   "rss_mb": 52.34688,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30443.008438195,
+   "temp": 51.8,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.0,
+   "system_pct": 25.1,
+   "rss_mb": 52.51072,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30444.013670652,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 52.67456,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30445.019236443,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.0,
+   "rss_mb": 52.854784,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30446.024549178,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 53.018624,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30447.029882895,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 53.182464,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30448.035472056,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.4,
+   "system_pct": 25.0,
+   "rss_mb": 53.346304,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30449.040878755,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 53.526528,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30450.046217102,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 24.9,
+   "rss_mb": 53.690368,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30451.051645505,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 53.854208,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30452.057165222,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.0,
+   "rss_mb": 54.018048,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30453.062489644,
+   "temp": 51.8,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.5,
+   "rss_mb": 54.181888,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30454.067967787,
+   "temp": 52.35,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 24.9,
+   "rss_mb": 54.362112,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30455.073499802,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 54.525952,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30456.078938187,
+   "temp": 52.35,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.4,
+   "system_pct": 25.2,
+   "rss_mb": 54.689792,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30457.084305553,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 54.853632,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30458.089694049,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 24.9,
+   "rss_mb": 55.033856,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30459.094826971,
+   "temp": 51.8,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 55.197696,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30460.100177171,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.1,
+   "rss_mb": 55.361536,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30461.105581871,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 101.0,
+   "system_pct": 25.2,
+   "rss_mb": 55.54176,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30462.110848405,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.0,
+   "rss_mb": 55.738368,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30463.116389439,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.0,
+   "rss_mb": 55.902208,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30464.121848899,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.2,
+   "rss_mb": 56.066048,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30465.12723047,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 56.229888,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30466.132634078,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 56.410112,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30467.138209557,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 24.9,
+   "rss_mb": 56.573952,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30468.143676906,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.2,
+   "rss_mb": 56.737792,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30469.149094348,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 56.918016,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30470.154617605,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 98.9,
+   "system_pct": 25.1,
+   "rss_mb": 57.081856,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30471.159858417,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 101.5,
+   "system_pct": 25.1,
+   "rss_mb": 57.245696,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30472.165070878,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.0,
+   "system_pct": 24.9,
+   "rss_mb": 57.409536,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30473.170381228,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 57.58976,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30474.175688282,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.0,
+   "rss_mb": 57.7536,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30475.181222799,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 24.9,
+   "rss_mb": 57.91744,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30476.186613927,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.1,
+   "rss_mb": 58.097664,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30477.19195861,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.2,
+   "rss_mb": 58.277888,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30478.197369998,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 24.9,
+   "rss_mb": 58.441728,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30479.20266183,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 58.605568,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30480.208258996,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 24.8,
+   "rss_mb": 58.769408,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30481.213690717,
+   "temp": 49.6,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 58.949632,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30482.219240216,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.1,
+   "rss_mb": 59.113472,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30483.224575697,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 59.277312,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30484.229906344,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 59.457536,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30485.235470399,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 25.2,
+   "rss_mb": 59.621376,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30486.240731547,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 24.9,
+   "rss_mb": 59.785216,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30487.245929547,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 24.9,
+   "rss_mb": 59.949056,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30488.251155121,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.1,
+   "rss_mb": 60.12928,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30489.256732621,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.3,
+   "rss_mb": 60.29312,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30490.262116843,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.4,
+   "system_pct": 24.9,
+   "rss_mb": 60.45696,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30491.267451232,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 60.6208,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30492.272978862,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.1,
+   "rss_mb": 60.801024,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30493.278202214,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.2,
+   "rss_mb": 60.964864,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30494.283590085,
+   "temp": 49.05,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.0,
+   "rss_mb": 61.128704,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30495.288960993,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.0,
+   "rss_mb": 61.292544,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30496.294367865,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 25.0,
+   "rss_mb": 61.472768,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30497.299889292,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.9,
+   "system_pct": 25.2,
+   "rss_mb": 61.652992,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30498.305202533,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 61.8496,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30499.310435886,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 24.9,
+   "rss_mb": 62.029824,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30500.315840851,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.9,
+   "system_pct": 24.9,
+   "rss_mb": 62.193664,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30501.32110813,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 99.5,
+   "system_pct": 25.3,
+   "rss_mb": 62.357504,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30502.326676428,
+   "temp": 51.25,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.0,
+   "system_pct": 25.1,
+   "rss_mb": 62.521344,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30503.332023985,
+   "temp": 50.7,
+   "freq_khz": 2400000,
+   "cpu_pct": 100.5,
+   "system_pct": 24.9,
+   "rss_mb": 62.701568,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30504.332109928,
+   "temp": 49.05,
+   "freq_khz": 2400000,
+   "cpu_pct": 33.0,
+   "system_pct": 8.2,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30505.332192353,
+   "temp": 50.15,
+   "freq_khz": 2400000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30506.332271889,
+   "temp": 49.05,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30507.332350443,
+   "temp": 46.85,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30508.332429516,
+   "temp": 48.5,
+   "freq_khz": 2400000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30509.332517645,
+   "temp": 49.05,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30510.332607645,
+   "temp": 47.95,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30511.332697978,
+   "temp": 47.4,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30512.332802773,
+   "temp": 47.95,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.5,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30513.332900606,
+   "temp": 47.4,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30514.332993125,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30515.333083402,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30516.333173643,
+   "temp": 47.95,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30517.333265717,
+   "temp": 47.95,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30518.333356662,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30519.333446662,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30520.333538515,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30521.333630071,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30522.333720257,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30523.333809499,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30524.333897648,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30525.333988575,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30526.334078317,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30527.33416904,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30528.334259004,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.734336,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30529.334351524,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.75072,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30530.33444297,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.75072,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30531.334532083,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.75072,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30532.33462303,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30533.334715272,
+   "temp": 46.85,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30534.334805626,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30535.334894628,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30536.33498426,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.2,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30537.335075337,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30538.335164321,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30539.335253435,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30540.335340696,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30541.335430736,
+   "temp": 45.2,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30542.335519054,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30543.335608557,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30544.335697579,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30545.335790563,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 62.767104,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30546.335881196,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.783488,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30547.335972163,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.783488,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30548.336062778,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30549.336155004,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30550.336248193,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30551.336341567,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30552.336433793,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30553.336527075,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30554.33663382,
+   "temp": 45.2,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.3,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30555.336726435,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.2,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30556.336817477,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 1.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30557.336910185,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30558.337001023,
+   "temp": 44.1,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30559.337094509,
+   "temp": 46.3,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30560.337186866,
+   "temp": 45.75,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30561.337279056,
+   "temp": 45.2,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30562.337370043,
+   "temp": 45.2,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  },
+  {
+   "t": 30563.337462214,
+   "temp": 45.2,
+   "freq_khz": 1500000,
+   "cpu_pct": 0.0,
+   "system_pct": 0.0,
+   "rss_mb": 62.799872,
+   "throttle": "throttled=0x0"
+  }
+ ],
+ "sync": [
+  [
+   0.007766152997646714,
+   1797151241.22061
+  ],
+  [
+   0.013880211998184677,
+   1797151241.2216933
+  ]
+ ],
+ "bounds": [
+  30313.635196849,
+  30373.695215311,
+  30383.695609836,
+  30503.695987848,
+  30563.756016854
+ ],
+ "power": {
+  "idle": {
+   "priz": "pi5-priz",
+   "kart": "pi5",
+   "bas": 1797181554.8558068,
+   "son": 1797181614.9160852,
+   "sure_sn": 60.06,
+   "n": 60,
+   "enerji_j": 388.342,
+   "enerji_wh": 0.107873,
+   "ortalama_w": 6.4659,
+   "kapsama": 1.0,
+   "en_buyuk_bosluk_sn": 1.055,
+   "min_w": 6.299,
+   "maks_w": 7.088,
+   "tampon_bas": 1797159986.9334526,
+   "yontem": "W(t) par\u00e7al\u0131 do\u011frusal, trapez; kenarlar kom\u015fu \u00f6rnekten ara de\u011fer",
+   "ornekler": [
+    [
+     1797181555.312,
+     6.521,
+     220.962,
+     0.065
+    ],
+    [
+     1797181556.317,
+     7.088,
+     220.986,
+     0.065
+    ],
+    [
+     1797181557.318,
+     7.05,
+     220.986,
+     0.065
+    ],
+    [
+     1797181558.321,
+     7.05,
+     220.986,
+     0.07
+    ],
+    [
+     1797181559.321,
+     6.929,
+     220.905,
+     0.07
+    ],
+    [
+     1797181560.323,
+     7.004,
+     220.905,
+     0.07
+    ],
+    [
+     1797181561.325,
+     7.004,
+     220.905,
+     0.067
+    ],
+    [
+     1797181562.328,
+     6.412,
+     220.967,
+     0.067
+    ],
+    [
+     1797181563.377,
+     6.411,
+     220.967,
+     0.065
+    ],
+    [
+     1797181564.332,
+     6.411,
+     220.967,
+     0.065
+    ],
+    [
+     1797181565.333,
+     6.338,
+     220.969,
+     0.065
+    ],
+    [
+     1797181566.334,
+     6.411,
+     220.969,
+     0.065
+    ],
+    [
+     1797181567.337,
+     6.411,
+     220.969,
+     0.065
+    ],
+    [
+     1797181568.337,
+     6.379,
+     220.982,
+     0.065
+    ],
+    [
+     1797181569.338,
+     6.33,
+     220.982,
+     0.065
+    ],
+    [
+     1797181570.339,
+     6.33,
+     220.982,
+     0.065
+    ],
+    [
+     1797181571.341,
+     6.323,
+     220.982,
+     0.065
+    ],
+    [
+     1797181572.344,
+     6.353,
+     220.982,
+     0.065
+    ],
+    [
+     1797181573.344,
+     6.353,
+     220.982,
+     0.065
+    ],
+    [
+     1797181574.389,
+     6.441,
+     221.043,
+     0.065
+    ],
+    [
+     1797181575.349,
+     6.358,
+     221.043,
+     0.065
+    ],
+    [
+     1797181576.353,
+     6.358,
+     221.043,
+     0.065
+    ],
+    [
+     1797181577.356,
+     6.469,
+     221.056,
+     0.065
+    ],
+    [
+     1797181578.355,
+     6.427,
+     221.056,
+     0.065
+    ],
+    [
+     1797181579.359,
+     6.427,
+     221.056,
+     0.065
+    ],
+    [
+     1797181580.36,
+     6.425,
+     221.007,
+     0.065
+    ],
+    [
+     1797181581.367,
+     6.406,
+     221.007,
+     0.065
+    ],
+    [
+     1797181582.365,
+     6.406,
+     221.007,
+     0.065
+    ],
+    [
+     1797181583.368,
+     6.4,
+     221.03,
+     0.065
+    ],
+    [
+     1797181584.369,
+     6.425,
+     221.03,
+     0.065
+    ],
+    [
+     1797181585.416,
+     6.461,
+     221.03,
+     0.065
+    ],
+    [
+     1797181586.372,
+     6.461,
+     220.96,
+     0.065
+    ],
+    [
+     1797181587.374,
+     6.363,
+     220.96,
+     0.065
+    ],
+    [
+     1797181588.377,
+     6.363,
+     220.96,
+     0.065
+    ],
+    [
+     1797181589.379,
+     6.449,
+     220.927,
+     0.065
+    ],
+    [
+     1797181590.382,
+     6.391,
+     220.927,
+     0.065
+    ],
+    [
+     1797181591.383,
+     6.391,
+     220.927,
+     0.065
+    ],
+    [
+     1797181592.386,
+     6.414,
+     220.904,
+     0.065
+    ],
+    [
+     1797181593.389,
+     6.398,
+     220.904,
+     0.065
+    ],
+    [
+     1797181594.389,
+     6.398,
+     220.904,
+     0.065
+    ],
+    [
+     1797181595.392,
+     6.299,
+     220.966,
+     0.065
+    ],
+    [
+     1797181596.447,
+     6.409,
+     220.966,
+     0.065
+    ],
+    [
+     1797181597.397,
+     6.409,
+     220.966,
+     0.065
+    ],
+    [
+     1797181598.395,
+     6.466,
+     220.957,
+     0.065
+    ],
+    [
+     1797181599.397,
+     6.361,
+     220.957,
+     0.065
+    ],
+    [
+     1797181600.399,
+     6.361,
+     220.957,
+     0.065
+    ],
+    [
+     1797181601.401,
+     6.552,
+     220.917,
+     0.065
+    ],
+    [
+     1797181602.403,
+     6.387,
+     220.917,
+     0.065
+    ],
+    [
+     1797181603.405,
+     6.387,
+     220.917,
+     0.065
+    ],
+    [
+     1797181604.407,
+     6.378,
+     220.975,
+     0.065
+    ],
+    [
+     1797181605.409,
+     6.39,
+     220.975,
+     0.065
+    ],
+    [
+     1797181606.409,
+     6.408,
+     220.975,
+     0.065
+    ],
+    [
+     1797181607.457,
+     6.408,
+     220.875,
+     0.065
+    ],
+    [
+     1797181608.414,
+     6.38,
+     220.875,
+     0.065
+    ],
+    [
+     1797181609.415,
+     6.44,
+     220.875,
+     0.065
+    ],
+    [
+     1797181610.416,
+     6.44,
+     220.904,
+     0.065
+    ],
+    [
+     1797181611.418,
+     6.473,
+     220.904,
+     0.065
+    ],
+    [
+     1797181612.421,
+     6.444,
+     220.904,
+     0.065
+    ],
+    [
+     1797181613.424,
+     6.444,
+     220.938,
+     0.065
+    ],
+    [
+     1797181614.426,
+     6.373,
+     220.938,
+     0.065
+    ]
+   ],
+   "ornek_sutunlari": [
+    "zaman_epoch",
+    "guc_w",
+    "gerilim_v",
+    "akim_a"
+   ]
+  },
+  "warm": {
+   "priz": "pi5-priz",
+   "kart": "pi5",
+   "bas": 1797181614.9160852,
+   "son": 1797181624.9165232,
+   "sure_sn": 10.0,
+   "n": 10,
+   "enerji_j": 78.978,
+   "enerji_wh": 0.021938,
+   "ortalama_w": 7.8975,
+   "kapsama": 1.0,
+   "en_buyuk_bosluk_sn": 1.047,
+   "min_w": 6.442,
+   "maks_w": 8.312,
+   "tampon_bas": 1797159986.9334526,
+   "yontem": "W(t) par\u00e7al\u0131 do\u011frusal, trapez; kenarlar kom\u015fu \u00f6rnekten ara de\u011fer",
+   "ornekler": [
+    [
+     1797181615.426,
+     6.442,
+     220.938,
+     0.065
+    ],
+    [
+     1797181616.428,
+     6.442,
+     221.011,
+     0.065
+    ],
+    [
+     1797181617.43,
+     8.261,
+     221.011,
+     0.08
+    ],
+    [
+     1797181618.477,
+     8.312,
+     221.011,
+     0.08
+    ],
+    [
+     1797181619.434,
+     8.312,
+     220.947,
+     0.08
+    ],
+    [
+     1797181620.436,
+     8.305,
+     220.947,
+     0.081
+    ],
+    [
+     1797181621.438,
+     8.229,
+     220.947,
+     0.081
+    ],
+    [
+     1797181622.44,
+     8.229,
+     220.872,
+     0.081
+    ],
+    [
+     1797181623.443,
+     8.19,
+     220.872,
+     0.081
+    ],
+    [
+     1797181624.445,
+     8.287,
+     220.872,
+     0.081
+    ]
+   ],
+   "ornek_sutunlari": [
+    "zaman_epoch",
+    "guc_w",
+    "gerilim_v",
+    "akim_a"
+   ]
+  },
+  "active": {
+   "priz": "pi5-priz",
+   "kart": "pi5",
+   "bas": 1797181624.9165232,
+   "son": 1797181744.917421,
+   "sure_sn": 120.001,
+   "n": 120,
+   "enerji_j": 1013.099,
+   "enerji_wh": 0.281416,
+   "ortalama_w": 8.4424,
+   "kapsama": 1.0,
+   "en_buyuk_bosluk_sn": 1.065,
+   "min_w": 8.231,
+   "maks_w": 8.547,
+   "tampon_bas": 1797159986.9334526,
+   "yontem": "W(t) par\u00e7al\u0131 do\u011frusal, trapez; kenarlar kom\u015fu \u00f6rnekten ara de\u011fer",
+   "ornekler": [
+    [
+     1797181625.447,
+     8.287,
+     220.959,
+     0.081
+    ],
+    [
+     1797181626.448,
+     8.314,
+     220.959,
+     0.081
+    ],
+    [
+     1797181627.453,
+     8.297,
+     220.959,
+     0.081
+    ],
+    [
+     1797181628.452,
+     8.297,
+     220.943,
+     0.081
+    ],
+    [
+     1797181629.5,
+     8.238,
+     220.943,
+     0.081
+    ],
+    [
+     1797181630.459,
+     8.231,
+     220.943,
+     0.081
+    ],
+    [
+     1797181631.481,
+     8.231,
+     220.985,
+     0.081
+    ],
+    [
+     1797181632.462,
+     8.317,
+     220.985,
+     0.082
+    ],
+    [
+     1797181633.463,
+     8.444,
+     220.985,
+     0.082
+    ],
+    [
+     1797181634.47,
+     8.444,
+     220.918,
+     0.082
+    ],
+    [
+     1797181635.466,
+     8.37,
+     220.918,
+     0.082
+    ],
+    [
+     1797181636.467,
+     8.429,
+     220.918,
+     0.082
+    ],
+    [
+     1797181637.468,
+     8.429,
+     220.943,
+     0.082
+    ],
+    [
+     1797181638.47,
+     8.474,
+     220.943,
+     0.082
+    ],
+    [
+     1797181639.472,
+     8.436,
+     220.943,
+     0.082
+    ],
+    [
+     1797181640.53,
+     8.436,
+     220.936,
+     0.082
+    ],
+    [
+     1797181641.476,
+     8.496,
+     220.936,
+     0.082
+    ],
+    [
+     1797181642.479,
+     8.391,
+     220.936,
+     0.082
+    ],
+    [
+     1797181643.481,
+     8.391,
+     221.011,
+     0.082
+    ],
+    [
+     1797181644.484,
+     8.471,
+     221.011,
+     0.082
+    ],
+    [
+     1797181645.484,
+     8.438,
+     221.011,
+     0.082
+    ],
+    [
+     1797181646.489,
+     8.438,
+     220.942,
+     0.082
+    ],
+    [
+     1797181647.488,
+     8.463,
+     220.942,
+     0.082
+    ],
+    [
+     1797181648.489,
+     8.508,
+     220.942,
+     0.082
+    ],
+    [
+     1797181649.495,
+     8.508,
+     220.959,
+     0.082
+    ],
+    [
+     1797181650.494,
+     8.449,
+     220.959,
+     0.081
+    ],
+    [
+     1797181651.542,
+     8.399,
+     220.959,
+     0.081
+    ],
+    [
+     1797181652.498,
+     8.399,
+     220.882,
+     0.081
+    ],
+    [
+     1797181653.5,
+     8.343,
+     220.882,
+     0.082
+    ],
+    [
+     1797181654.503,
+     8.533,
+     220.882,
+     0.082
+    ],
+    [
+     1797181655.506,
+     8.533,
+     220.975,
+     0.082
+    ],
+    [
+     1797181656.507,
+     8.524,
+     220.975,
+     0.082
+    ],
+    [
+     1797181657.509,
+     8.462,
+     220.975,
+     0.082
+    ],
+    [
+     1797181658.51,
+     8.462,
+     220.928,
+     0.082
+    ],
+    [
+     1797181659.512,
+     8.469,
+     220.928,
+     0.082
+    ],
+    [
+     1797181660.514,
+     8.411,
+     220.928,
+     0.082
+    ],
+    [
+     1797181661.517,
+     8.411,
+     220.894,
+     0.082
+    ],
+    [
+     1797181662.579,
+     8.431,
+     220.894,
+     0.082
+    ],
+    [
+     1797181663.521,
+     8.375,
+     220.894,
+     0.082
+    ],
+    [
+     1797181664.522,
+     8.375,
+     221.046,
+     0.082
+    ],
+    [
+     1797181665.526,
+     8.45,
+     221.046,
+     0.082
+    ],
+    [
+     1797181666.527,
+     8.401,
+     221.046,
+     0.082
+    ],
+    [
+     1797181667.528,
+     8.401,
+     220.915,
+     0.082
+    ],
+    [
+     1797181668.529,
+     8.409,
+     220.915,
+     0.082
+    ],
+    [
+     1797181669.533,
+     8.507,
+     220.915,
+     0.082
+    ],
+    [
+     1797181670.532,
+     8.507,
+     220.972,
+     0.082
+    ],
+    [
+     1797181671.535,
+     8.406,
+     220.972,
+     0.082
+    ],
+    [
+     1797181672.537,
+     8.374,
+     220.972,
+     0.082
+    ],
+    [
+     1797181673.586,
+     8.374,
+     220.971,
+     0.082
+    ],
+    [
+     1797181674.542,
+     8.414,
+     220.971,
+     0.082
+    ],
+    [
+     1797181675.543,
+     8.483,
+     220.971,
+     0.082
+    ],
+    [
+     1797181676.544,
+     8.483,
+     220.98,
+     0.082
+    ],
+    [
+     1797181677.546,
+     8.522,
+     220.98,
+     0.082
+    ],
+    [
+     1797181678.552,
+     8.483,
+     220.98,
+     0.082
+    ],
+    [
+     1797181679.549,
+     8.483,
+     220.93,
+     0.082
+    ],
+    [
+     1797181680.551,
+     8.456,
+     220.93,
+     0.082
+    ],
+    [
+     1797181681.555,
+     8.482,
+     220.93,
+     0.082
+    ],
+    [
+     1797181682.555,
+     8.482,
+     220.915,
+     0.082
+    ],
+    [
+     1797181683.56,
+     8.363,
+     220.915,
+     0.081
+    ],
+    [
+     1797181684.607,
+     8.394,
+     220.915,
+     0.081
+    ],
+    [
+     1797181685.561,
+     8.394,
+     220.902,
+     0.081
+    ],
+    [
+     1797181686.562,
+     8.492,
+     220.902,
+     0.082
+    ],
+    [
+     1797181687.564,
+     8.423,
+     220.902,
+     0.082
+    ],
+    [
+     1797181688.566,
+     8.423,
+     220.953,
+     0.082
+    ],
+    [
+     1797181689.568,
+     8.486,
+     220.953,
+     0.082
+    ],
+    [
+     1797181690.57,
+     8.382,
+     220.953,
+     0.082
+    ],
+    [
+     1797181691.572,
+     8.382,
+     220.938,
+     0.082
+    ],
+    [
+     1797181692.575,
+     8.499,
+     220.938,
+     0.082
+    ],
+    [
+     1797181693.577,
+     8.538,
+     220.938,
+     0.082
+    ],
+    [
+     1797181694.579,
+     8.538,
+     221.03,
+     0.082
+    ],
+    [
+     1797181695.63,
+     8.436,
+     221.03,
+     0.082
+    ],
+    [
+     1797181696.582,
+     8.443,
+     221.03,
+     0.082
+    ],
+    [
+     1797181697.584,
+     8.443,
+     220.949,
+     0.082
+    ],
+    [
+     1797181698.587,
+     8.454,
+     220.949,
+     0.082
+    ],
+    [
+     1797181699.585,
+     8.477,
+     220.949,
+     0.082
+    ],
+    [
+     1797181700.588,
+     8.477,
+     220.973,
+     0.082
+    ],
+    [
+     1797181701.591,
+     8.367,
+     220.973,
+     0.082
+    ],
+    [
+     1797181702.592,
+     8.493,
+     220.973,
+     0.082
+    ],
+    [
+     1797181703.595,
+     8.493,
+     221.018,
+     0.082
+    ],
+    [
+     1797181704.597,
+     8.48,
+     221.018,
+     0.082
+    ],
+    [
+     1797181705.597,
+     8.547,
+     221.018,
+     0.082
+    ],
+    [
+     1797181706.647,
+     8.547,
+     220.949,
+     0.082
+    ],
+    [
+     1797181707.601,
+     8.464,
+     220.949,
+     0.082
+    ],
+    [
+     1797181708.602,
+     8.483,
+     220.949,
+     0.082
+    ],
+    [
+     1797181709.604,
+     8.483,
+     220.933,
+     0.082
+    ],
+    [
+     1797181710.606,
+     8.449,
+     220.933,
+     0.082
+    ],
+    [
+     1797181711.607,
+     8.547,
+     220.933,
+     0.082
+    ],
+    [
+     1797181712.61,
+     8.547,
+     220.951,
+     0.082
+    ],
+    [
+     1797181713.612,
+     8.489,
+     220.951,
+     0.082
+    ],
+    [
+     1797181714.614,
+     8.46,
+     220.951,
+     0.082
+    ],
+    [
+     1797181715.619,
+     8.46,
+     220.963,
+     0.082
+    ],
+    [
+     1797181716.617,
+     8.502,
+     220.963,
+     0.082
+    ],
+    [
+     1797181717.665,
+     8.478,
+     220.963,
+     0.082
+    ],
+    [
+     1797181718.62,
+     8.478,
+     220.997,
+     0.082
+    ],
+    [
+     1797181719.623,
+     8.409,
+     220.997,
+     0.082
+    ],
+    [
+     1797181720.624,
+     8.48,
+     220.997,
+     0.082
+    ],
+    [
+     1797181721.627,
+     8.48,
+     221.015,
+     0.082
+    ],
+    [
+     1797181722.628,
+     8.493,
+     221.015,
+     0.082
+    ],
+    [
+     1797181723.63,
+     8.434,
+     221.015,
+     0.082
+    ],
+    [
+     1797181724.632,
+     8.434,
+     220.974,
+     0.082
+    ],
+    [
+     1797181725.634,
+     8.508,
+     220.974,
+     0.082
+    ],
+    [
+     1797181726.635,
+     8.502,
+     220.974,
+     0.082
+    ],
+    [
+     1797181727.638,
+     8.502,
+     220.942,
+     0.082
+    ],
+    [
+     1797181728.703,
+     8.453,
+     220.942,
+     0.082
+    ],
+    [
+     1797181729.649,
+     8.393,
+     220.942,
+     0.082
+    ],
+    [
+     1797181730.643,
+     8.393,
+     220.947,
+     0.082
+    ],
+    [
+     1797181731.658,
+     8.468,
+     220.947,
+     0.082
+    ],
+    [
+     1797181732.651,
+     8.403,
+     220.947,
+     0.082
+    ],
+    [
+     1797181733.651,
+     8.403,
+     220.933,
+     0.082
+    ],
+    [
+     1797181734.658,
+     8.512,
+     220.933,
+     0.083
+    ],
+    [
+     1797181735.655,
+     8.46,
+     220.933,
+     0.083
+    ],
+    [
+     1797181736.656,
+     8.46,
+     220.944,
+     0.083
+    ],
+    [
+     1797181737.658,
+     8.487,
+     220.944,
+     0.082
+    ],
+    [
+     1797181738.66,
+     8.473,
+     220.944,
+     0.082
+    ],
+    [
+     1797181739.709,
+     8.473,
+     220.925,
+     0.082
+    ],
+    [
+     1797181740.665,
+     8.43,
+     220.925,
+     0.082
+    ],
+    [
+     1797181741.669,
+     8.417,
+     220.925,
+     0.082
+    ],
+    [
+     1797181742.667,
+     8.417,
+     220.949,
+     0.082
+    ],
+    [
+     1797181743.671,
+     8.469,
+     220.949,
+     0.082
+    ],
+    [
+     1797181744.67,
+     8.456,
+     220.949,
+     0.082
+    ]
+   ],
+   "ornek_sutunlari": [
+    "zaman_epoch",
+    "guc_w",
+    "gerilim_v",
+    "akim_a"
+   ]
+  },
+  "post": {
+   "priz": "pi5-priz",
+   "kart": "pi5",
+   "bas": 1797181744.917421,
+   "son": 1797181804.9777102,
+   "sure_sn": 60.06,
+   "n": 60,
+   "enerji_j": 397.605,
+   "enerji_wh": 0.110446,
+   "ortalama_w": 6.6201,
+   "kapsama": 1.0,
+   "en_buyuk_bosluk_sn": 1.059,
+   "min_w": 6.425,
+   "maks_w": 8.456,
+   "tampon_bas": 1797159986.9334526,
+   "yontem": "W(t) par\u00e7al\u0131 do\u011frusal, trapez; kenarlar kom\u015fu \u00f6rnekten ara de\u011fer",
+   "ornekler": [
+    [
+     1797181745.673,
+     8.456,
+     221.045,
+     0.082
+    ],
+    [
+     1797181746.674,
+     7.802,
+     221.045,
+     0.071
+    ],
+    [
+     1797181747.676,
+     7.237,
+     221.045,
+     0.071
+    ],
+    [
+     1797181748.686,
+     7.237,
+     220.974,
+     0.071
+    ],
+    [
+     1797181749.681,
+     7.198,
+     220.974,
+     0.071
+    ],
+    [
+     1797181750.739,
+     7.205,
+     220.974,
+     0.071
+    ],
+    [
+     1797181751.704,
+     7.205,
+     220.948,
+     0.071
+    ],
+    [
+     1797181752.693,
+     6.518,
+     220.948,
+     0.066
+    ],
+    [
+     1797181753.69,
+     6.551,
+     220.948,
+     0.066
+    ],
+    [
+     1797181754.694,
+     6.551,
+     220.951,
+     0.066
+    ],
+    [
+     1797181755.693,
+     6.516,
+     220.951,
+     0.066
+    ],
+    [
+     1797181756.695,
+     6.426,
+     220.951,
+     0.066
+    ],
+    [
+     1797181757.699,
+     6.426,
+     220.94,
+     0.066
+    ],
+    [
+     1797181758.699,
+     6.495,
+     220.94,
+     0.066
+    ],
+    [
+     1797181759.701,
+     6.468,
+     220.94,
+     0.066
+    ],
+    [
+     1797181760.703,
+     6.468,
+     220.973,
+     0.066
+    ],
+    [
+     1797181761.752,
+     6.469,
+     220.973,
+     0.066
+    ],
+    [
+     1797181762.709,
+     6.509,
+     220.973,
+     0.066
+    ],
+    [
+     1797181763.71,
+     6.509,
+     220.968,
+     0.066
+    ],
+    [
+     1797181764.722,
+     6.524,
+     220.968,
+     0.066
+    ],
+    [
+     1797181765.713,
+     6.521,
+     220.968,
+     0.066
+    ],
+    [
+     1797181766.717,
+     6.521,
+     220.972,
+     0.066
+    ],
+    [
+     1797181767.718,
+     6.454,
+     220.972,
+     0.066
+    ],
+    [
+     1797181768.718,
+     6.527,
+     220.972,
+     0.066
+    ],
+    [
+     1797181769.719,
+     6.527,
+     221.014,
+     0.066
+    ],
+    [
+     1797181770.721,
+     6.458,
+     221.014,
+     0.066
+    ],
+    [
+     1797181771.724,
+     6.552,
+     221.014,
+     0.066
+    ],
+    [
+     1797181772.771,
+     6.552,
+     220.952,
+     0.066
+    ],
+    [
+     1797181773.728,
+     6.548,
+     220.952,
+     0.066
+    ],
+    [
+     1797181774.73,
+     6.508,
+     220.952,
+     0.066
+    ],
+    [
+     1797181775.737,
+     6.508,
+     220.902,
+     0.066
+    ],
+    [
+     1797181776.732,
+     6.54,
+     220.902,
+     0.066
+    ],
+    [
+     1797181777.737,
+     6.444,
+     220.902,
+     0.066
+    ],
+    [
+     1797181778.74,
+     6.444,
+     220.924,
+     0.066
+    ],
+    [
+     1797181779.745,
+     6.484,
+     220.924,
+     0.066
+    ],
+    [
+     1797181780.751,
+     6.442,
+     220.924,
+     0.066
+    ],
+    [
+     1797181781.743,
+     6.442,
+     220.906,
+     0.066
+    ],
+    [
+     1797181782.747,
+     6.503,
+     220.906,
+     0.066
+    ],
+    [
+     1797181783.797,
+     6.556,
+     220.906,
+     0.066
+    ],
+    [
+     1797181784.748,
+     6.556,
+     220.89,
+     0.066
+    ],
+    [
+     1797181785.751,
+     6.491,
+     220.89,
+     0.066
+    ],
+    [
+     1797181786.752,
+     6.451,
+     220.89,
+     0.066
+    ],
+    [
+     1797181787.753,
+     6.451,
+     220.984,
+     0.066
+    ],
+    [
+     1797181788.755,
+     6.554,
+     220.984,
+     0.066
+    ],
+    [
+     1797181789.759,
+     6.526,
+     220.984,
+     0.066
+    ],
+    [
+     1797181790.761,
+     6.526,
+     220.935,
+     0.066
+    ],
+    [
+     1797181791.762,
+     6.426,
+     220.935,
+     0.066
+    ],
+    [
+     1797181792.763,
+     6.497,
+     220.935,
+     0.066
+    ],
+    [
+     1797181793.766,
+     6.497,
+     221.002,
+     0.066
+    ],
+    [
+     1797181794.824,
+     6.544,
+     221.002,
+     0.066
+    ],
+    [
+     1797181795.769,
+     6.507,
+     221.002,
+     0.066
+    ],
+    [
+     1797181796.772,
+     6.507,
+     220.876,
+     0.066
+    ],
+    [
+     1797181797.772,
+     6.425,
+     220.876,
+     0.066
+    ],
+    [
+     1797181798.773,
+     6.54,
+     220.876,
+     0.066
+    ],
+    [
+     1797181799.774,
+     6.54,
+     220.97,
+     0.066
+    ],
+    [
+     1797181800.775,
+     6.451,
+     220.97,
+     0.066
+    ],
+    [
+     1797181801.778,
+     6.462,
+     220.97,
+     0.066
+    ],
+    [
+     1797181802.781,
+     6.462,
+     221.015,
+     0.066
+    ],
+    [
+     1797181803.792,
+     6.494,
+     221.015,
+     0.066
+    ],
+    [
+     1797181804.784,
+     6.484,
+     221.015,
+     0.066
+    ]
+   ],
+   "ornek_sutunlari": [
+    "zaman_epoch",
+    "guc_w",
+    "gerilim_v",
+    "akim_a"
+   ]
+  }
+ }
+}
