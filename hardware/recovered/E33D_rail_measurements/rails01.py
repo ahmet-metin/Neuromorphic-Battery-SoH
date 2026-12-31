@@ -8,7 +8,14 @@ if sys.argv[1:]==['adc']:
   print(json.dumps([t,b,vals]),flush=True);time.sleep(max(0,.2-clock()+t))
 import akida,numpy as np
 from akd1000_e33d_run import load_bundle
-url='http://192.168.137.10/api/tapo'
+import os
+from urllib.parse import quote
+url=os.environ.get('SNNSOH_TAPO_URL','').rstrip('/')
+meter_mac=os.environ.get('SNNSOH_TAPO_MAC','').lower()
+meter_name=os.environ.get('SNNSOH_TAPO_NAME','pi5-priz')
+meter_query=quote(meter_name,safe='')
+if not url or not meter_mac:
+ raise SystemExit('Set SNNSOH_TAPO_URL and SNNSOH_TAPO_MAC for the measurement service and meter.')
 def get(s=''):
  for i in range(3):
   try:return json.load(u.urlopen(url+s,timeout=4))
@@ -16,8 +23,8 @@ def get(s=''):
    if i==2:raise
    time.sleep(.3)
 def stamp():
- a=get();p=next(x for x in a['prizler'] if x['ad']=='pi5-priz')
- assert p['mac'].lower()=='98:ba:5f:72:b8:71' and p['yas_sn']<4 and p['guc_w']!=None
+ a=get();p=next(x for x in a['prizler'] if x['ad']==meter_name)
+ assert p['mac'].lower()==meter_mac and p['yas_sn']<4 and p['guc_w']!=None
  return a['zaman']
 
 assert akida.__version__=='2.19.3'
@@ -61,7 +68,7 @@ def execute(k,trial):
  post=check();assert post[0]==0 and post[1]<=1e-5,post
  rows=list(map(json.loads,f.read_text().splitlines()))
  def phase(t0,t1):
-  meter=get(f'/seri?priz=pi5-priz&bas={t0+off}&son={t1+off}&ornek=1')
+  meter=get(f'/seri?priz={meter_query}&bas={t0+off}&son={t1+off}&ornek=1')
   assert meter['kapsama']==1 and meter['n']>=7 and meter['en_buyuk_bosluk_sn']<2.5,meter
   sel=[s for s in rows if s[0]>=t0 and s[1]<=t1]
   ts=[(l+h)/2 for l,h,w in sel];assert max(np.diff([t0]+ts+[t1]))<.55
