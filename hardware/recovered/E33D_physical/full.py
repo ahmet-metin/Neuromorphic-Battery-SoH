@@ -1,6 +1,13 @@
 import time,json,subprocess,sys,urllib.request as u
 from pathlib import Path as P
-url='http://192.168.137.10/api/tapo'
+import os
+from urllib.parse import quote
+url=os.environ.get('SNNSOH_TAPO_URL','').rstrip('/')
+meter_mac=os.environ.get('SNNSOH_TAPO_MAC','').lower()
+meter_name=os.environ.get('SNNSOH_TAPO_NAME','pi5-priz')
+meter_query=quote(meter_name,safe='')
+if not url or not meter_mac:
+ raise SystemExit('Set SNNSOH_TAPO_URL and SNNSOH_TAPO_MAC for the measurement service and meter.')
 def get(s=''):
  for i in range(3):
   try:return json.load(u.urlopen(url+s,timeout=4))
@@ -8,11 +15,11 @@ def get(s=''):
    if i==2:raise
    time.sleep(.3)
 def stamp():
- a=get();p=next(x for x in a['prizler'] if x['ad']=='pi5-priz')
- assert p['mac'].lower()=='98:ba:5f:72:b8:71' and p['yas_sn']<4 and p['guc_w']!=None
+ a=get();p=next(x for x in a['prizler'] if x['ad']==meter_name)
+ assert p['mac'].lower()==meter_mac and p['yas_sn']<4 and p['guc_w']!=None
  return a['zaman']
 def power(k,a,b):
- d=get(f'/seri?priz=pi5-priz&bas={a}&son={b}&ornek=1')
+ d=get(f'/seri?priz={meter_query}&bas={a}&son={b}&ornek=1')
  P(k+'.power.json').write_text(json.dumps(d,indent=2))
  print(k,d['n'],d['ortalama_w'],d['kapsama'],flush=True)
 import akida,numpy as np
@@ -24,7 +31,7 @@ P('out').mkdir(exist_ok=True);os.chdir('out')
 def save(n,d):P(n).write_text(json.dumps(d))
 def meter(k,a,b):
  time.sleep(1.6)
- d=get(f'/seri?priz=pi5-priz&bas={a}&son={b}&ornek=1')
+ d=get(f'/seri?priz={meter_query}&bas={a}&son={b}&ornek=1')
  assert d['kapsama']==1 and d['n']>=10 and all(x[1]!=None for x in d['ornekler']),d
  save(k+'.power.json',d);print(k,d['n'],d['ortalama_w'],flush=True)
 for f in files:
