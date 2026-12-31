@@ -52,7 +52,29 @@ python figures/build_figure_data.py
 python figures/plot_results.py
 ```
 
+## Selected results
+
+### Effect of the initial IC reference
+
+![Reference gains and first-RPT sensitivity](figures/plots/reference_sensitivity.png)
+
+Cell-specific reference gains persist after excluding the first RPT from scoring. [PDF](figures/plots/reference_sensitivity.pdf)
+
+### System-level energy comparison
+
+![CPU and AKD1000 changes in active power, throughput and total energy](figures/plots/energy_power_throughput.png)
+
+Lower active power does not necessarily reduce total energy per prediction when throughput falls. [PDF](figures/plots/energy_power_throughput.pdf)
+
+### Startup reliability
+
+![First and second prediction mismatch rates in targeted startup trials](figures/plots/startup.png)
+
+The startup experiment distinguishes the first prediction from subsequent reference-checked outputs for the targeted models. [PDF](figures/plots/startup.pdf)
+
 ## Reproduce experiments
+
+The [reproducibility guide](REPRODUCIBILITY.md) maps manuscript tables to saved experiments and explains the configurable project and hardware paths.
 
 The original experiment notebooks retain the original experiment IDs and their source code. Start with the dataset preparation instructions, then use the E29E2 and E29D2 notebooks for the software comparisons and the E33A–E33D notebooks for conversion and Akida validation. The E34 V3 notebook and archived source package contain the refitted baselines.
 
