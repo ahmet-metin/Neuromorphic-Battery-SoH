@@ -45,6 +45,15 @@ python validation/run_checks.py
 
 The checks run on an ordinary CPU without training models or using the Akida SDK. They recalculate cell-balanced RMSE, the first-RPT exclusion analysis, energy and timing comparisons, and startup statistics from the retained results. The checks also compare all 180 converted model files with their original hardware report fingerprints and validate their saved prediction counts (test vectors are not included).
 
+To reproduce the uncertainty analysis of the six matched CPU--AKD1000 energy comparisons (five runs per condition):
+
+```bash
+python -m pip install scipy
+python validation/energy_uncertainty.py
+```
+
+The [verification script](validation/energy_uncertainty.py) reads the original 90 saturation-run records, selects the 60 matched-model runs and calculates Welch intervals on log-energy values and common-offset and differential-gain sensitivity. The [results CSV](validation/energy_uncertainty.csv) includes total and idle-subtracted energy intervals. The intervals quantify repeatability, not a complete calibrated uncertainty budget.
+
 To rebuild the numerical plotting data and verification plots:
 
 ```bash
